@@ -40,7 +40,7 @@ Luego se lo puede invocar de dos formar:
 
 Solo se puede usar esta notación con los operadores: + , - , ! , ~
 
-## Prefix notation
+## Postfix notation
 Solo disponible para métodos sin parámetros. Por ejemplo el método:
 
   `def isAlive: Boolean = true`
